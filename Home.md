@@ -1,2 +1,12 @@
-[[Conductor]]
+## Background Information
+* [Concert Documentation](http://musebots.weebly.com)
 
+Getting Started Using the Musebots
+=
+The musebot framework has several components which need to work together.  They can each be implemented separately.  Download a test suite of them [here]().
+
+## Parts of the Framework
+* The [[folder structure]]...
+* [[The Conductor]]...
+* A simple [[Template Musebot]]...
+* Connections between [[remote computers]]...
