@@ -1,5 +1,6 @@
-## Background Information
-* [Concert Documentation](http://musebots.weebly.com)
+## Examples of Musebots in Action
+* [In concert...](http://musebots.weebly.com)
+* [Max for Live...](https://www.youtube.com/watch?v=DISSxeRRkkw)
 
 Getting Started Using the Musebots
 =
