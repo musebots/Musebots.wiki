@@ -1,3 +1,5 @@
+The musebot framework is a specification and collection of implementations for music artificial intelligence softwares that play together.  Designed for [musical metacreation](http://musicalmetacreation.org/musebots/), it consists in many individual software agents by different programmers which each have their own open sound control API that they expose to each other.  Each musebot's API shares syntactical features with the others, but each interprets the messages it receives differently.  Thus, when they play together, the musebots often interact with each other the way humans do: as different individuals, with different personalities, speaking a language with intersubjective meaning.
+
 ## Examples of Musebots in Action
 * [In concert](http://musebots.weebly.com) at the Gold Saucer, Vancouver, on July 28th 2017.
 * Musebot-driven [algorithmic composition in Max for Live](https://www.youtube.com/watch?v=DISSxeRRkkw).
