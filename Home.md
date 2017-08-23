@@ -4,7 +4,7 @@
 
 Getting Started Using the Musebots
 =
-The musebot framework has several components which need to work together.  They can each be implemented separately.  Download a test suite of them [here]().
+The musebot framework has several components which need to work together.  They can each be implemented separately.  Download a test suite of them [here](https://github.com/musebots/Musebots/blob/master/MattMusebotSuiteJuly2017Concert.zip).
 
 ## Parts of the Framework
 * The [[folder structure]]: where to store the components of the framework on your hard drive, relative to each other.
