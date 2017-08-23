@@ -8,7 +8,8 @@ Getting Started Using the Musebots
 =
 The musebot framework has several components which need to work together.  They can each be implemented separately.  Download a test suite of them [here](https://github.com/musebots/Musebots/blob/master/MattMusebotSuiteJuly2017Concert.zip).
 
-## Parts of the Framework
+## Using the Framework
+* [[Software Requirements]]: most of the existing musebots run as Max/MSP patches or as standalone applications built in max, but any program capable of sending and receiving OSC messages over UDP can participate in the musebot framework.
 * The [[folder structure]]: where to store the components of the framework on your hard drive, relative to each other.
 * [[The Conductor|Musebot Conductor Application]]: the application, script or patch that launches the bots.
 * A simple [[Template Musebot]]: a musebot template in Max/MSP.
