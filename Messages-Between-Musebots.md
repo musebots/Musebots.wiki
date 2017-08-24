@@ -13,4 +13,5 @@ The messages a musebot sends and understands are up to its developer.  However, 
 `0.568` is the value of the message.  Depending on the message description, it might send values in different formats.  For example some messages send lists of integers describing MIDI notes.  Others send lists of floats describing the loudnesses of different frequency bands.  This message uses just a single float to articulate its point.
 
 ### Some Common Descriptive Messages
-* `/density`: a float between 0. and 1. describing the amount of space your musebot is taking up in the conversation.
+* `/density`: a float between `0.` and `1.` describing the amount of space a musebot is taking up in the conversation.  Example: `/broadcast/density myBotName 0.568`.
+* `/notepool`: a list of numbers describing the pitches a musebot is playing right now, approximated as MIDI note numbers.  Some bots send floats for greater accuracy.  Others may only send integers.  Example: `/broadcast/density myBotName 54 30 86 0 4.5 7.84`.
