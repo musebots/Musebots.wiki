@@ -1,0 +1,1 @@
+The Musebot Framework is the work of many people, including Arne Eigenfeldt, Ollie Bown, Matt Horrigan, Paul Paroczai, Yves Candau and Tristan Bayfield.
