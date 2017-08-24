@@ -1,4 +1,4 @@
-Musebots live in the following structure:
+Musebots live in the following structure, as can be seen by unzipping any [example suites](../blob/master/MattMusebotSuiteJuly2017Concert.zip).
 
 | any ```parent``` | | | |
 |-|:-:| -:| -:|
