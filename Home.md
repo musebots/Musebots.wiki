@@ -4,7 +4,7 @@ The musebot framework is a specification, and collection of implementations for,
 * [In concert](http://musebots.weebly.com) at the Gold Saucer, Vancouver, on July 28th 2017.
 * Musebot-driven [algorithmic composition in Max for Live](https://www.youtube.com/watch?v=DISSxeRRkkw).
 
-Getting Started Using the Musebots
+Getting Started Using and Making Musebots
 =
 The musebot framework has several components which need to work together.  They can each be implemented separately.  Download a test suite of them [here](https://github.com/musebots/Musebots/blob/master/MattMusebotSuiteJuly2017Concert.zip).
 
