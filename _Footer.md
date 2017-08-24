@@ -1,1 +1,1 @@
-The Musebot Framework is the work of many people, including Arne Eigenfeldt, Ollie Bown, Matt Horrigan, Paul Paroczai, Yves Candau and Tristan Bayfield.
+The Musebot Framework is the work of many people, including [Arne Eigenfeldt](https://github.com/aeigenfeldt), [Ollie Bown](https://github.com/orsjb), [Matt Horrigan](https://github.com/mattHorrigan), [Paul Paroczai](https://vimeo.com/user20056468), [Yves Candau](https://github.com/ycandau) and [Tristan Bayfield](https://github.com/tribayf).  If you make musebots too, link yourself to this wiki!
