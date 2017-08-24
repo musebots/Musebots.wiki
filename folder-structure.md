@@ -1,6 +1,6 @@
 Musebots live in the following structure:
 
-| any ```parent folder``` | | | |
+| any ```parent``` | | | |
 |-|:-:| -:| -:|
 | | ```MusebotConductorApplication``` | ```my_conductor``` (folder) | ```my_conductor``` (patch)|
 | | ```Musebots``` | ```some_musebot``` (folder) | ```some_musebot``` (patch) |
