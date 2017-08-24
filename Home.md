@@ -13,5 +13,5 @@ The musebot framework has several components which need to work together.  They 
 * The [[folder structure]]: where to store the components of the framework on your hard drive, relative to each other.
 * [[The Conductor|Musebot Conductor Application]]: the application, script or patch that launches the bots.
 * A simple [[Template Musebot]]: a musebot template in Max/MSP.
-* Connections between [[remote computers]]: rapidly networking between musebot conductors on different computers.
 * [[Sending and Receiving Messages|Messages Between Musebots]]: the languages the musebots speak to each other.
+* Connections between [[remote computers]]: rapidly networking between musebot conductors on different computers.
