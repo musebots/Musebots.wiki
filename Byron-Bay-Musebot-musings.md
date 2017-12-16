@@ -5,5 +5,9 @@ In order to do this, we needed to establish a replacement for the Conductor's as
 We finally settled on a very stable system:
 * create an ad-hoc network on one of the Apple computers which everyone joins;
 * use a reserved UDP port (6000) for messages between bots;
-* 
+* one person sends a downbeat message (/broadcast/downbeat botname tempo bar_number); 
+* everyone else is required to generate their own internal timings for that measure;
+* if using more than one musebot per computer, you are required to set your own (probably reserved) ports.
+
+
 
